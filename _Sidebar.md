@@ -21,6 +21,6 @@
 * [[SPI Flash Controller]]
 * [[UART & I2C Modules]]
 
-### Development
-* [[Simulation with Verilator]]
-* [[FPGA Synthesis Results]]
+### Configuring the KRV-32 core
+* [[Building KRV-32 Vivado project]]
+* [[Steps to add your custom IP with KRV-32]]
