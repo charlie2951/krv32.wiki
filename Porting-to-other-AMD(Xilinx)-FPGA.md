@@ -1,6 +1,6 @@
 ## Steps for Building KRV-32 SoC for other Xilinx FPGA
 
-If you dont have Nexys-4 DDR or Basys-3 board, you can try building KRV-32 SoC for other Xilinx FPGA. Steps are mentioned below:
+If you don't have Nexys-4 DDR or Basys-3 board, you can try building KRV-32 SoC for other Xilinx FPGA. Steps are mentioned below:
 
 1. Download your board XDC file from the official [Digilent GitHub repo](https://github.com/digilent/digilent-xdc)
 2. **(Important)** Refer to Nexys-4 DDR / Basys-3 XDC file available inside `src` directory and try to map the pins of PMOD headers (JA, JB, JC, etc.) with your board's pin. Also include the line:
@@ -28,7 +28,7 @@ set_property PULLUP true [get_ports { i2c1_scl }];
 7. Create a new top module by copying and renaming it as per your board.
 8. Remove i/o pins from top in case you are unable to map. In the maximum case, you might have a problem with mapping on board LEDs and 7-segment displays. For example, your board does not have 7-seg display. Then disable 7-seg ip in top module and disable it's port from pin definitions in i/o ports. In the same way, if your board does not have 8 LEDs, assign as much as you can and assign other pins to any PMOD header pin that is available and not mapped (such as JD), or you can even assign some free push button or slide switches. In that case, it will act as input only.
 9. Include the top module in your project `$RTL_DIR/top_basys3.v \` , replace the file name with your top module. Make sure that your `top_boardname.v` file is inside `RTL` dir.
-11. If you have different `clock` speed rather than 100MHz, edit the following line and put correct time period, for 100Mhz, T=10ns. For example, if your board has 50MHz clock then T=20 and put `-waveform {0 10}`
+11. If you have a different `clock` speed rather than 100MHz, edit the following line and put correct time period, for 100Mhz, T=10ns. For example, if your board has 50MHz clock then T=20 and put `-waveform {0 10}`
 
 ```
 ## Clock signal
@@ -43,6 +43,7 @@ wire rst;
 assign rst = !reset;
 
 ```
-13. After generating `mcs`, upload the `mcs` using the instructions given [here]. 
+13. After generating `mcs`, upload the `mcs` using the instructions given [here](https://github.com/charlie2951/krv32/wiki/Preparing-your-board). 
+14. Still, if you are unable to build, then you can mention it in `issue` section with detailed error messages. 
 
 
