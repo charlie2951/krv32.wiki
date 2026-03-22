@@ -9,6 +9,8 @@
 ### Core Architecture
 * [[ISA Support (RV32I)]]
 * [[Pipeline Stages]]
+* [[Instruction Decoder]]
+* [[ALU]]
 * [[Control Unit Logic]]
 
 ### Peripherals & Memory
