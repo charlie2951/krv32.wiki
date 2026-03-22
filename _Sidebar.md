@@ -2,6 +2,7 @@
 * [[Home]]
 * [[Hello World]]
 * [[Preparing your board]]
+* [[FPGA board pin mapping]]
 * [[Toolchain Setup]]
 
 ### Core Architecture
