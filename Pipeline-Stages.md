@@ -1,0 +1,4 @@
+KRV-32 was developed from scratch without any dedicated IPs. The 1st version of KRV-32 was developed during a student summer training session at School of Electronics Engineering, [KIIT Deemed to be University](www.kiit.ac.in). This is a multi-cycle CPU and does not have any pipelining approach. <p> 
+Typically, instructions take 4 cycles, and Load/STORE can take up to 6 clock cycles. However, some pipeline registers have been added in FSM to improve timing and to get rid of timing violations at 100MHz. 
+<p>
+In the next releases, we may introduce pipeline. At this stage, we primarily focus on functionality and support for wide range of peripherals and drivers to make it more user-friendly.
