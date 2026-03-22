@@ -35,4 +35,5 @@
 
 ### Configuring the KRV-32 core
 * [[Building KRV-32 Vivado project]]
+* [[Porting KRV32 to non-AMD FPGA]]
 * [[Steps to add your custom IP with KRV-32]]
