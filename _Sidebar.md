@@ -4,7 +4,7 @@
 * [[Preparing your board]]
 * [[FPGA board pin mapping]]
 * [[Toolchain Setup]]
-* [[Uploading Hex files]]
+* [[Uploading Hex file]]
 
 ### Core Architecture
 * [[ISA Support (RV32E)]]
