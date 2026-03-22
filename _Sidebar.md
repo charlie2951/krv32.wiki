@@ -7,7 +7,7 @@
 * [[Uploading Hex file]]
 
 ### Core Architecture
-* [[ISA Support (RV32E)]]
+* [[ISA Support (RV32I)]]
 * [[Pipeline Stages]]
 * [[Control Unit Logic]]
 
