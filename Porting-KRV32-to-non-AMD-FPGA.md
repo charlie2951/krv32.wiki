@@ -209,4 +209,4 @@ void timer_delay_us(Timer_TypeDef *timer, uint32_t val) {
     while(timer_status(timer) == 0); 
 }
 ```
-For clock freq=100MHz, time period=10ns, so to generate a delay of 1usec, the multiplication factor should be 100. That is implemented using bit shifting, avoiding heavy multiplication (RV32I does not have a multiplier; repeated addition will take place). For new clock frequency, find out what the multiplication factor should be and implement it for the same to get accurate delay.
+For clock freq=100MHz, time period=10ns, so to generate a delay of 1usec, the multiplication factor should be 100. That is implemented using bit shifting, avoiding heavy multiplication (RV32I does not have a multiplier; repeated addition will take place). For new clock frequency, find out what the multiplication factor should be and implement it for the same to get accurate delay. Change this line `uint32_t counts = (val << 6) + (val << 5) + (val << 2);` to update the `counts` value.
