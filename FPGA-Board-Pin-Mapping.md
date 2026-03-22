@@ -24,4 +24,6 @@
 
 <p>
 For Nexys-4 DDR and Basys-3 board, which uses Artix-7 series FPGA, LEDS are active high and a total of 8 LEDs (GPIO-8 to 15) are connected. Refer to the table mentioned above. <p>
-For location of different pmod headers, check the manual of your board.
+
+> [!IMPORTANT]
+> For location of different pmod headers, check the manual of your board.
