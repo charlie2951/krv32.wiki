@@ -4,6 +4,7 @@
 * [[Preparing your board]]
 * [[FPGA board pin mapping]]
 * [[Toolchain Setup]]
+* [[Building Toolchain on Ubuntu]]
 * [[Uploading Hex file]]
 
 ### Core Architecture
