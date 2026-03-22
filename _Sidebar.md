@@ -1,6 +1,7 @@
 ### Getting Started
 * [[Home]]
 * [[Hello World]]
+* [[Preparing your board]]
 * [[Toolchain Setup]]
 
 ### Core Architecture
