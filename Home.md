@@ -3,7 +3,7 @@
 # A subset of RISC-V architecture (RV32I) SoC implementation for FPGA 
 A tiny version of `RISC-V` for low-resource FPGA developed by the **Integrated System Design lab, School of Electronics, KIIT University** <p>
 **Objective**
-The main objective of this project is to prototype a RISC-V 32-bit CPU with an **RV32 base integer (RV32I) instruction set**. The CPU is coded using Verilog HDL from scratch and most of the instruction sets are implemented. The code is compatible with the GNU RISC-V toolchain (both assembler and compiler).
+The main objective of this project is to prototype a RISC-V 32-bit CPU with an **RV32 base integer (RV32I) instruction set**. The CPU is implemented in Verilog HDL from scratch, and the RV32I instruction set is implemented. The code is compatible with the GNU RISC-V toolchain (both assembler and compiler).
 ## Features of KRV-32 soft IP SOC
 1. Supports RISC-V RV-32I extension
 2. Compatible with GNU toolchain
@@ -16,7 +16,7 @@ The main objective of this project is to prototype a RISC-V 32-bit CPU with an *
 9. Dedicated hardware IP for onboard 7-segment display.
 10. Crypto core based on 32-bit AES, both encryption and decryption
 11. Hardware timer and free-running counter for generating an accurate delay
-12. Tested in Artix-7 series FPGA embedded in Digilent Nexys-4 DDR board
+12. Tested in Artix-7 series FPGA embedded in Digilent Nexys-4 DDR and Basys-3 board
 13. Timing violations are fixed at 100MHz.
 14. SDK with customized `Makefile` and a variety of drivers for sensor interfacing
 15. Several example demos have been provided
