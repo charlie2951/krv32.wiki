@@ -1,9 +1,9 @@
 # Building Toolchain from Source
 
-If you are a linux user, you can build RISC-V GNU toolchain from source, Steps are given below for Ubuntu plaform. For Windows users, download the previously build toolchain from [here](https://sysprogs.com/getfile/40/risc-v-gcc7.7.1.exe)
+If you are a linux user, you can build RISC-V GNU toolchain from source. Steps are given below for Ubuntu plaform. For Windows users, download the previously build toolchain from [here](https://sysprogs.com/getfile/40/risc-v-gcc7.7.1.exe). Ubuntu users can also download the previously build toolchain from [here](https://github.com/riscv-collab/riscv-gnu-toolchain/releases). For other linux users, you might have to build it from source. Typical steps are given below.
 
-## Steps for Generating Hex code from RISC-V C code
-1. Install prerequisites for Ubuntu
+## Steps for building toolchain from source
+1. Install prerequisites for Ubuntu/other linux (package name and repo command (dnf for RHEL variant, apt-get for Ubuntu) may vary depending upon Linux distros).
 ```
 $ sudo apt-get install autoconf automake autotools-dev curl python3 python3-pip python3-tomli libmpc-dev libmpfr-dev libgmp-dev gawk build-essential bison flex texinfo gperf libtool patchutils bc zlib1g-dev libexpat-dev ninja-build git cmake libglib2.0-dev libslirp-dev
 ```
