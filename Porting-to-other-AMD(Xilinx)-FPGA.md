@@ -43,7 +43,7 @@ wire rst;
 assign rst = !reset;
 
 ```
-13. After generating `mcs`, upload the `mcs` using the instructions given [here](https://github.com/charlie2951/krv32/wiki/Preparing-your-board). 
+13. After generating `mcs`, upload the `mcs` using the instructions given [here](https://github.com/charlie2951/krv32/wiki/Preparing-your-board). Make sure that you are using the correct Flash manufacturer and size. Refer to your board manual to get which flash is available in your board.
 14. Still, if you are unable to build, then you can mention it in `issue` section with detailed error messages. 
 
 
