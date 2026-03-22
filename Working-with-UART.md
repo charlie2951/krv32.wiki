@@ -38,4 +38,23 @@ int main(void)
 }
 ```
 
-In this code, the UART receives a keystroke user input and prints in the serial monitor which key is pressed.
+In this code, the UART receives a keystroke user input and prints in the serial monitor which key is pressed. <p>
+
+### Using high-level API style printf()
+In the current release of SDK, a high level API is introduced to print data on serial monitor. This works exactly the same as standard `printf` in C but does not have support of printing floating point `%f`. Sample code is shown below.
+
+```c
+#include<stdint.h>
+#include "printf.h"
+
+// --- Main Entry Point ---
+int main(void) {
+        
+    printf("System Booting...\n");
+    printf("Value: %d | Hex: %x | Bin: %b\n", 42, 42, 42);
+    printf("Hello, %s!\n", "Embedded World");
+
+    while(1);
+    return 0;
+}
+```
