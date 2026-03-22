@@ -12,6 +12,7 @@
 * [[Instruction Decoder]]
 * [[ALU]]
 * [[Control Unit Logic]]
+* [[Register write back]]
 
 ### Peripherals & Memory
 * [[Memory Map]]
