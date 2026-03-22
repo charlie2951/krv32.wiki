@@ -27,6 +27,7 @@
 * [[Interfacing BMP180 barometric pressure sensor]]
 * [[MPU6050 interfacing]]
 * [[ADXL345 interfacing]]
+* [[SSD1306 OLED interfacing]]
 
 ### Peripherals & Memory
 * [[Memory Map]]
