@@ -23,9 +23,8 @@ int main(void)
   uart_sendline(UART1,"RISC-V UART is listenting and ready to transmit or receive\n\r");
     while(1){
     uart_sendline(UART1,"Press any key in keyboard: \n\r");
-    //Receive data from UART and display to LED
-    //subtract 48 to convert ASCII to number
-     uint8_t rx_data =uart_receive(UART1);
+    //Receive data from UART 
+    uint8_t rx_data =uart_receive(UART1);
     uart_sendline(UART1,"You pressed:  ");
     uart_send(UART1,(char)rx_data);
     uart_sendline(UART1,"\n\r ");
@@ -38,3 +37,5 @@ int main(void)
 
 }
 ```
+
+In this code, the UART receives a keystroke user input and prints in the serial monitor which key is pressed.
