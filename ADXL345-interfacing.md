@@ -4,7 +4,7 @@ The ADXL345 is a small, thin, low power, 3-axis accelerometer with high resoluti
 
 **1. Interfacing using I2C**
 
-Connect SDA to JA-3 and SCL to JA-4
+Connect `SDA` to JA-3 and `SCL` to JA-4, Connect `CS` line of sensor to 3.3V, **`SD0` should be grounded in I2C mode.**
 
 ```c
 #include "i2c.h"
@@ -37,4 +37,42 @@ int main() {
 
 **2. Using SPI to interface ADXL345**
 
-updating soon
+ ```c
+#include "printf.h"
+#include "spi.h"
+#include "adxl345.h"
+#include "delay.h"
+
+// Define our SPI Configuration
+// If System Clock = 100MHz, Divider 50 = 2MHz SPI Clock
+#define SPI_CLOCK_DIVIDER 50 
+
+int main(void) {
+    adxl345_data_t accel;
+
+       printf("--- SPI Universal Master Test ---\r\n");
+
+    /* adxl_init() now performs:
+       1. spi_init(SPI_CLOCK_DIVIDER, 3) -> Mode 3 is required for ADXL345
+       2. Device ID verification (0xE5)
+       3. Power and Format configuration
+    */
+    if (adxl345_spi_init(SPI_CLOCK_DIVIDER)) {
+       printf("ADXL345 Initialized Successfully!\r\n");
+    } else {
+        printf("ADXL345 Error: ID Mismatch or Hardware Timeout\r\n");
+        // Loop here on error
+        while(1);
+    }
+
+    while(1) {
+        // Read X, Y, Z data in one multi-byte SPI burst
+        adxl345_read_accel(&accel);
+        printf("\r\nX: %d, Y: %d, Z: %d",(int32_t)accel.x, (int32_t)accel.y, (int32_t)accel.z); 
+        // Wait approx 500ms between samples
+        delay(500000); 
+    }
+
+    return 0;
+}
+```
