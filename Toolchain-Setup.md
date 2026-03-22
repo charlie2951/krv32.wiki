@@ -5,7 +5,7 @@
 3. Optional: Install **VSCode** for editing and writing C code. Also, you can use any text editor such as notepad.
 4. Clone the `krv32` git repo into your local machine.
 5. Navigate to the `SDK` directory from your terminal. Whenever you are creating an application, make sure that it is present inside the `SDK` directory, the `Makefile` will not be able to find it for building.
-6. Type `make clean` to clear all temporary package. Typically this is required if you have done some changes in libraries present inside `include` directory, otherwise, no need to run `make clean`.
-7. Generate firmware by typing `make APP=filename`, do not type `.c`. extension in filename. For example: if your code name is `hello.c` then type `make APP=hello`. The `Makefile` will automatically build the firmware for you.
-8. Upload the generated `firmware.hex` using UART using the process mentioned [here](linkurl).
+6. Type `make clean` to clear all temporary packages. Typically, this is required if you have made some changes in libraries present inside `include` directory, otherwise, no need to run `make clean`.
+7. Generate firmware by typing `make APP=filename`, do not type `.c`. extension in filename. For example, if your code name is `hello.c` then type `make APP=hello`. The `Makefile` will automatically build the firmware for you.
+8. Upload the generated `firmware.hex` using UART using the process mentioned [here](https://github.com/charlie2951/krv32/wiki/Uploading-Hex-file).
 
