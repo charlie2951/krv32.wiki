@@ -1,5 +1,7 @@
 # Building `MCS` file from source
-In general, the updated pre-build `.mcs` file is distributed and available inside `mcs` directory. If you have changed any RTL source or constraint file, or decided to re-generate `MCS` file for experimental purposes, then you need to build the project. A dedicated TCL script is provided in `src` directory to automate the task.
+
+> [!NOTE]
+> In general, the updated pre-build `.mcs` file is distributed and available inside `mcs` directory. If you have changed any RTL source or constraint file, or decided to re-generate `MCS` file for experimental purposes, then you need to build the project. A dedicated TCL script is provided in `src` directory to automate the task.
 
 ## Steps to build the Vivado project (Tested on Vivado 2024.2)
 1. Clone the repo.
