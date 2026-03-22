@@ -16,6 +16,18 @@
 * [[Control Unit Logic]]
 * [[Register write back]]
 
+### KRV-32 SDK Tutorial
+* [[Building your first application]]
+* [[Working with UART]]
+* [[Working with on-board LEDs]]
+* [[Interfacing on-board 7-segment display]]
+* [[Accessing internal timer]]
+* [[Using the internal counter]]
+* [[Interfacing DHT11 sensor]]
+* [[Interfacing BMP180 barometric pressure sensor]]
+* [[MPU6050 interfacing]]
+* [[ADXL345 interfacing]]
+
 ### Peripherals & Memory
 * [[Memory Map]]
 * [[SPI Flash Controller]]
