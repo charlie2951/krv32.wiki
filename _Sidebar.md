@@ -7,6 +7,7 @@
 * [[Uploading Hex file]]
 
 ### Core Architecture
+* [[SoC Top Module]]
 * [[ISA Support (RV32I)]]
 * [[Pipeline Stages]]
 * [[Instruction Decoder]]
