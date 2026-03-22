@@ -37,6 +37,8 @@ int main() {
 
 **2. Using SPI to interface ADXL345**
 
+The ADXL345 connects to microcontrollers via SPI using 4-wire mode (CS, SDO, SDA, SCL). Key connections for Arduino/similar boards include mapping CS to board SPI interface pin `SS (JC[pin-1])`, SDA to `MOSI (JC[pin-3])`, SDO to `MISO (JC[pin-4])`, and SCL to `SCK (JC[pin-2])`
+
  ```c
 #include "printf.h"
 #include "spi.h"
