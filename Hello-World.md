@@ -15,5 +15,5 @@ return 0;
 }
 ```
 
-1. Compile the code and upload via UART. The compilation and uploading process is mentioned [here](url).
+1. Compile the code and upload via UART. The compilation and uploading process is mentioned [here](https://github.com/charlie2951/krv32/wiki/Toolchain-Setup).
 2. Open a serial terminal app or simply type python3 read_serial.py <COM NO> to see the output.
