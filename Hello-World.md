@@ -1,7 +1,8 @@
 # Using the KRV-32 SDK
 
 ## create a simple C code to print `Hello World` in Serial Monitor
-
+Open your favourite text editor and create the file named `hello.c` and save it inside `SDK` with `.c` extension.
+ 
 ```
 #include "delay.h"
 #include "printf.h"
@@ -14,5 +15,5 @@ return 0;
 }
 ```
 
-1. Compile the code and upload via UART
+1. Compile the code and upload via UART. The compilation and uploading process is mentioned [here](url).
 2. Open a serial terminal app or simply type python3 read_serial.py <COM NO> to see the output.
