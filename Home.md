@@ -22,6 +22,6 @@ The main objective of this project is to prototype a RISC-V 32-bit CPU with an *
 15. Several example demos have been provided
    <p></p>
 
-
+**Explore the source code in [GitHub repo of KRV-32.](https://github.com/charlie2951/krv32)**
 
 _**This wiki site is under development**_
