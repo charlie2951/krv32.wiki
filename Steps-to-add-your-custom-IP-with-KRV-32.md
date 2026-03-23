@@ -309,7 +309,7 @@ Now build the project and generate `MCS`. Upload the `MCS` into the board flash 
 
 Now your hardware is ready. But you need `C API driver` to access your hardware. A sample RISC-V C code is provided below as a `gcd ip driver`. Also, if you want, you can split it into `.h` and `.c` files, which is a standard practice in driver development.
 
-### As a standalone C code
+### As a standalone C code (for beginners)
 
 ```c
 #define GCD_BASE 0x12000000
@@ -326,7 +326,7 @@ int find_gcd(int a, int b) {
     return REG_RES;
 }
 ```
-### As a separate driver
+### As a separate driver (Recommended)
  Save as `gcd_driver.h` inside `include` dir of `SDK`
 
 ```c
@@ -365,6 +365,7 @@ uint32_t compute_gcd(uint32_t a, uint32_t b);
 #endif // GCD_DRIVER_H
 ```
 <p>
+
 **Save as `gcd_driver.c` inside `include` <p>**
 
 ```c
@@ -381,15 +382,47 @@ uint32_t compute_gcd(uint32_t a, uint32_t b) {
 
     // 3. Poll the Done bit (Bit 1 of CTRL register)
     // We wait until the hardware pulls this bit high
-    while (!(GCD_INST->CTRL & GCD_DONE_BIT)) {
-        // Optional: NOP or yield if using an RTOS
-        __asm__ volatile ("nop"); 
-    }
+    while (!(GCD_INST->CTRL & GCD_DONE_BIT)) ;
 
     // 4. Read and return the result
     return GCD_INST->RESULT;
 }
 ```
 <p>
-**Example `main.c`** <p>
+
+**Write the test script `test_gcd.c`** <p>
+
+```c
+#include "printf.h"
+#include "gcd_driver.h"
+
+int main() {
+    uint32_t val1 = 3528; //number-1
+    uint32_t val2 = 3780; //number-2
+    uint32_t result;
+
+    printf("Starting RISC-V GCD Hardware Test...\n");
+
+    result = compute_gcd(val1, val2); //compute gcd
+
+    printf("Inputs: %d, %d\n", val1, val2);
+    printf("Hardware Calculated GCD: %d\n", result);
+   
+    while(1); //keep looping , its a standard practice in embedded system
+
+    return 0;
+}
+```
+This should be saved inside `SDK` where `Makefile` is present. Now put one entry in your `Makefile` so that compiler can find and compile your `gcd_driver` <p>
+
+```
+        $(INC_DIR)/seven_seg.o \
+	$(INC_DIR)/printf.o \
+	$(INC_DIR)/esp_wifi.o \
+        $(INC_DIR)/gcd_driver.o \**
+	$(INC_DIR)/thingspeak.o
+
+```
+<p>
+Now `make APP=test_gcd` to build your app and generate hex file. Then upload `hex` file via `uart` in `boot` mode. See serial monitor for gcd result.
 
