@@ -237,14 +237,14 @@ module gcd_riscv_wrapper (
     always @(posedge clk) begin
         if (rd_strobe && (addr[31:4] == BASE_ADDR[31:4])) begin
             case (addr[3:0])
-                4'h0:    data_out = reg_a;
-                4'h4:    data_out = reg_b;
-                4'h8:    data_out = {30'b0, gcd_done, 1'b0}; // Status bit
-                4'hC:    data_out = gcd_res;
-                default: data_out = 32'h0;
+                4'h0:    data_out <= reg_a;
+                4'h4:    data_out <= reg_b;
+                4'h8:    data_out <= {30'b0, gcd_done, 1'b0}; // Status bit
+                4'hC:    data_out <= gcd_res;
+                default: data_out <= 32'h0;
             endcase
         end else begin
-            data_out = 32'h0;
+            data_out <= 32'h0;
         end
     end
 
