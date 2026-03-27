@@ -28,6 +28,7 @@
 * [[MPU6050 interfacing]]
 * [[ADXL345 interfacing]]
 * [[SSD1306 OLED interfacing]]
+* [[Interfacing Winbond W25q SPI flash]]
 
 ### Peripherals & Memory
 * [[Memory Map]]
