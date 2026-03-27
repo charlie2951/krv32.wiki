@@ -14,8 +14,8 @@
 |I2C0 SCL| JA [pin-4]| Same as Nexys4 DDR|
 |I2C1 SDA|JA [pin-7]|Same as Nexys4 DDR|
 |I2C1 SCL| JA [pin-8]|Same as Nexys4 DDR|
-|Soft SPI master(GPIO bit banging)| JB-1(sck), JB-2(mosi), JB-3(miso), JB-4(cs)|same|
-|Hardware SPI master| JC-1(ss), JC-2(sck), JC-3(mosi), JC-4(miso)|same|
+|Soft SPI master(GPIO bit banging)| JB-1(sck), JB-2(mosi), JB-3(miso), JB-4(cs/ss)|same|
+|Hardware SPI master| JC-1(ss/cs), JC-2(sck), JC-3(mosi), JC-4(miso)|same|
 |7-seg display|Internally connected Disp-0 to 3| Same|
 | BOOT_Enable| J15 (High=BOOT mode, Low=Execution mode)|V17|
 |AES Crypto IP| Internally accessable via memory mapped registers|same|
