@@ -34,7 +34,7 @@ int main(void) {
     printf("\r\n--- RISC-V Flash System Ready ---\r\n");
 
     uint16_t id = w25q_get_id();
-    printf(\r\n"ID: ");
+    printf("\r\nID: ");
     print_hex_byte(id >> 8);
     uart_sendline(UART1, " ");
     print_hex_byte(id & 0xFF);
