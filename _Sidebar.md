@@ -27,6 +27,7 @@
 * [[Interfacing BMP180 barometric pressure sensor]]
 * [[MPU6050 interfacing]]
 * [[ADXL345 interfacing]]
+* [[BMP280/HW611 interfacing]]
 * [[SSD1306 OLED interfacing]]
 * [[Interfacing Winbond W25q SPI flash]]
 
