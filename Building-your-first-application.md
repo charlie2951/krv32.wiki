@@ -21,5 +21,5 @@ delay(1000000);//some delay
 return 0;
 }
 ```
-Build the app and upload the firmware in BOOT mode. After uploading, `done` will be displayed on the segment display. Disable the BOOT switch and press ~Reset` to start execution. <p>
+Build the app and upload the firmware in BOOT mode. After uploading, `done` will be displayed on the segment display. Disable the BOOT switch and press `Reset` to start execution. <p>
 :clap::clap::clap: Congratulations! You just built your 1st app on KRV-32.
