@@ -25,7 +25,7 @@ SDO: Address Select (Leave disconnected for I2C).
 #include "printf.h"
 #include "delay.h"
 #include "spi.h"//use it if using spi interface
-#define I2C_PORT I2C0
+#define I2C_PORT I2C1
 int main() {
     int32_t  temperature;
     uint32_t pressure;
@@ -47,8 +47,8 @@ int main() {
 
             // 2. Read the compensated values
             // Note: bme280_get_temperature MUST be called first to update t_fine
-            bme280_i2c_get_temperature(&I2C0, &temperature);
-            bme280_i2c_get_pressure(&I2C0, &pressure);
+            bme280_i2c_get_temperature(&I2C_PORT, &temperature);
+            bme280_i2c_get_pressure(&I2C_PORT, &pressure);
             //bme280_get_humidity(&I2C0, &humidity);
             // For SPI, use the following
            // bme280_get_temperature_spi(&temperature);
