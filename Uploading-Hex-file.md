@@ -1,4 +1,4 @@
-# Process of Uploading Hex file to board BRAM
+# Process of Uploading Application firmware to board 
 
 **Steps:**
 1. Make the `BOOT` switch `HIGH` to enable boot mode(slide switch: J15 of Nexys4 and V17 for Basys-3 board located at the extreme right side ).
