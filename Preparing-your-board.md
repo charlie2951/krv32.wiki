@@ -5,9 +5,8 @@
 **Download the previously built `MCS` file from the repo. It is located inside the `mcs` directory. Also, you can build your own `MCS` file (not recommended for beginners and required if you have changed the RTL code).**
 >[!IMPORTANT]
 > After MCS file flashing is completed, exit Vivado, switch off the board power, or unplug the USB cable. Then power it on again. This is required to load the configuration from flash.
-> Now you can see the LED chain pattern being displayed, and all 4 segments show '0000'
 
-## Steps for writing MCS file into FPGA Board's Flash memory (Tested on Nexys4-DDR and Basys-3 board with Vivado 2024.2)
+## Steps for writing MCS file into FPGA Board's Flash memory (Tested on Nexys4-DDR, Basys-3 and Arty A7 board with Vivado 2024.2)
 1. Open Vivado GUI and Open Hardware Manager after connecting the board to pc.
    <img width="605" height="380" alt="image" src="https://github.com/user-attachments/assets/0b190e41-a44a-4e24-8d88-d8b7e99a4878" />
 2. Click on `open-target` followed by `Auto-connect`.
@@ -21,10 +20,10 @@
 For Basys-3 board, follow this <p>
 <img width="595" height="364" alt="basys" src="https://github.com/user-attachments/assets/a8646c4f-b8ee-49e1-b926-2f1c89323345" />
 
-6. Browse and select the MCS file which should be inside the `impl_1` folder of the project dir. Program the flash.
+6. Browse and select the MCS file which should be inside the `impl_1` folder of the project dir (if build from source) or from your download location. Program the flash.
 
    <img width="324" height="440" alt="image" src="https://github.com/user-attachments/assets/c6484a6b-ecd4-4cea-ad51-a3d68b55cc4e" />
 
 >[!NOTE]
 > After MCS file flashing is completed, exit Vivado, switch off the board power, or unplug the USB cable. Then power it on again. This is required to load the configuration from flash.
-> Now you can see the LED chain pattern being displayed, and all 4 segments show '0000'
+> Now your board is ready to accept Hex files of application via bootloader.
