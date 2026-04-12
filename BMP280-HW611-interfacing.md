@@ -25,14 +25,15 @@ SDO: Address Select (Leave disconnected for I2C).
 #include "printf.h"
 #include "delay.h"
 #include "spi.h"//use it if using spi interface
+#define I2C_PORT I2C0
 int main() {
     int32_t  temperature;
     uint32_t pressure;
     uint32_t humidity;
 
     // Initialize I2C (adjust divider for your clock frequency)
-    i2c_init(&I2C0, 499); 
-    uint8_t resp = bme280_init_i2c(&I2C0);
+    i2c_init(&I2C_PORT, 499); 
+    uint8_t resp = bme280_init_i2c(&I2C_PORT);
     // For SPI use following
    // uint8_t resp = bme280_init_spi(10);
     // Initialize BME280
