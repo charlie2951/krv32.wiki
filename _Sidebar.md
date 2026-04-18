@@ -36,6 +36,9 @@
 * [[SPI Flash Controller]]
 * [[UART & I2C Modules]]
 
+### Arduino port of KRV32
+* [[Using Arduino IDE for KRV32]]
+
 ### Configuring the KRV-32 core
 * [[Building KRV-32 Vivado project]]
 * [[Porting to other AMD(Xilinx) FPGA]]
